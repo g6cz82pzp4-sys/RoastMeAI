@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "ROAST ME AI",
+  "short_name": "ROAST ME",
+  "description": "Dein Selfie. Deine Entscheidung. Dein Untergang. – KI-Roasts mit 4 Härtestufen, Stimmen, Videos & Battles.",
+  "lang": "de",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#07030b",
+  "theme_color": "#07030b",
+  "categories": ["entertainment", "lifestyle", "social"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "/icons/screenshot-1.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Roast-Ergebnis" }
+  ],
+  "shortcuts": [
+    { "name": "Roast starten", "url": "/#/roast", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Battle", "url": "/#/battle", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
