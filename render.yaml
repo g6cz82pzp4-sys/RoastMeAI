@@ -1,0 +1,58 @@
+# Render Blueprint – Ein-Klick-Deployment von ROAST ME AI
+# https://render.com/deploy?repo=https://github.com/g6cz82pzp4-sys/RoastMeAI
+services:
+  - type: web
+    name: roast-me-ai
+    runtime: node
+    region: frankfurt
+    plan: starter
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    disk:
+      name: roastme-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: DB_PATH
+        value: /var/data/roastme.db
+      - key: APP_TIMEZONE
+        value: Europe/Berlin
+      - key: MIN_AGE
+        value: "18"
+      # Eigene Domain? Dann hier https://deine-domain.de eintragen (sonst wird die Render-URL genutzt)
+      - key: BASE_URL
+        sync: false
+      - key: ADMIN_EMAILS
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: ELEVENLABS_API_KEY
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: SMTP_FROM
+        sync: false
+      - key: COMPANY_NAME
+        sync: false
+      - key: COMPANY_ADDRESS
+        sync: false
+      - key: COMPANY_EMAIL
+        sync: false
+      - key: COMPANY_REPRESENTATIVE
+        sync: false

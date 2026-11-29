@@ -22,7 +22,7 @@ const isProd = env('NODE_ENV') === 'production';
 const config = {
   isProd,
   port: Number(env('PORT', '3000')),
-  baseUrl: env('BASE_URL', 'http://localhost:3000').replace(/\/$/, ''),
+  baseUrl: (env('BASE_URL') || env('RENDER_EXTERNAL_URL') || 'http://localhost:3000').replace(/\/$/, ''),
   dbPath: env('DB_PATH', path.join(__dirname, '..', 'data', 'roastme.db')),
   timezone: env('APP_TIMEZONE', 'Europe/Berlin'),
   minAge: Number(env('MIN_AGE', '18')),

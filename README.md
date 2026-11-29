@@ -4,6 +4,12 @@
 
 Installierbare Comedy-PWA (Mobile-First, optimiert für Android/Samsung Galaxy, DE/EN): Selfie hochladen → eine multimodale KI (Claude) analysiert Pose, Outfit, Mimik und Szene → individueller Roast in vier Härtestufen. Dazu KI-Stimmen, animierte 9:16-Videos, Roast-Karten, Battles, Challenges, Empfehlungssystem und Stripe-Zahlungen.
 
+## Deployment
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/g6cz82pzp4-sys/RoastMeAI)
+
+Schritt-für-Schritt-Anleitung: [docs/DEPLOY.md](docs/DEPLOY.md)
+
 ## Schnellstart
 
 ```bash
